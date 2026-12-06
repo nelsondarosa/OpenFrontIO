@@ -1,0 +1,442 @@
+{
+  "$schema": "../../../info.schema.json",
+  "id": "RagamuffinWar",
+  "name": "Ragamuffin War",
+  "translation_key": "map.ragamuffinwar",
+  "categories": ["south_america"],
+  "location": {
+    "lat": -30.5,
+    "lon": -53.0
+  },
+  "author": "nelsondarosa",
+  "description": "A historical map of the Ragamuffin War, fought between 1835 and 1845 when republican rebels in Rio Grande do Sul revolted against the Empire of Brazil. Battle across the Pampas, the Serra Geral mountains, Lagoa dos Patos, and the Uruguay River as the Riograndense Republic, the Juliana Republic in Santa Catarina, Imperial Brazil, or neighboring Uruguay and Argentina.",
+  "nations": [
+    {
+      "coordinates": [842, 846],
+      "name": "Piratini",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [782, 676],
+      "name": "Caçapava do Sul",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [423, 543],
+      "name": "Alegrete",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [686, 825],
+      "name": "Bagé",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [961, 903],
+      "name": "Pelotas",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [1044, 737],
+      "name": "Camaquã",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [1285, 562],
+      "name": "Osório",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [1061, 566],
+      "name": "Triunfo",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [872, 586],
+      "name": "Cachoeira do Sul",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [649, 641],
+      "name": "São Gabriel",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [733, 525],
+      "name": "Santa Maria",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [764, 335],
+      "name": "Cruz Alta",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [951, 266],
+      "name": "Passo Fundo",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [1181, 312],
+      "name": "Vacaria",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [390, 339],
+      "name": "São Borja",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [223, 543],
+      "name": "Uruguaiana",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [463, 745],
+      "name": "Santana do Livramento",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [798, 1045],
+      "name": "Jaguarão",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [1516, 298],
+      "name": "Laguna",
+      "flag": "Juliana Republic"
+    },
+    {
+      "coordinates": [1276, 185],
+      "name": "Lages",
+      "flag": "Juliana Republic"
+    },
+    {
+      "coordinates": [1407, 389],
+      "name": "Araranguá",
+      "flag": "Juliana Republic"
+    },
+    {
+      "coordinates": [1138, 588],
+      "name": "Porto Alegre",
+      "flag": "Empire of Brazil"
+    },
+    {
+      "coordinates": [984, 964],
+      "name": "Rio Grande",
+      "flag": "Empire of Brazil"
+    },
+    {
+      "coordinates": [1183, 784],
+      "name": "Mostardas",
+      "flag": "Empire of Brazil"
+    },
+    {
+      "coordinates": [1561, 145],
+      "name": "Desterro",
+      "flag": "Empire of Brazil"
+    },
+    {
+      "coordinates": [1522, 21],
+      "name": "Itajaí",
+      "flag": "Empire of Brazil"
+    },
+    {
+      "coordinates": [1363, 461],
+      "name": "Torres",
+      "flag": "Empire of Brazil"
+    },
+    {
+      "coordinates": [950, 575],
+      "name": "Rio Pardo",
+      "flag": "Empire of Brazil"
+    },
+    {
+      "coordinates": [661, 273],
+      "name": "Santo Ângelo",
+      "flag": "Empire of Brazil"
+    },
+    {
+      "coordinates": [810, 200],
+      "name": "Palmeira das Missões",
+      "flag": "Empire of Brazil"
+    },
+    {
+      "coordinates": [1236, 88],
+      "name": "Curitibanos",
+      "flag": "Empire of Brazil"
+    },
+    {
+      "coordinates": [1337, 272],
+      "name": "São Joaquim",
+      "flag": "Empire of Brazil"
+    },
+    {
+      "coordinates": [919, 55],
+      "name": "Chapecó",
+      "flag": "Empire of Brazil"
+    },
+    {
+      "coordinates": [364, 1467],
+      "name": "Montevideo",
+      "flag": "uy"
+    },
+    {
+      "coordinates": [554, 1467],
+      "name": "Maldonado",
+      "flag": "uy"
+    },
+    {
+      "coordinates": [106, 1389],
+      "name": "Colonia",
+      "flag": "uy"
+    },
+    {
+      "coordinates": [33, 1154],
+      "name": "Fray Bentos",
+      "flag": "uy"
+    },
+    {
+      "coordinates": [81, 1005],
+      "name": "Paysandú",
+      "flag": "uy"
+    },
+    {
+      "coordinates": [100, 834],
+      "name": "Salto",
+      "flag": "uy"
+    },
+    {
+      "coordinates": [393, 895],
+      "name": "Tacuarembó",
+      "flag": "uy"
+    },
+    {
+      "coordinates": [676, 1014],
+      "name": "Melo",
+      "flag": "uy"
+    },
+    {
+      "coordinates": [643, 1171],
+      "name": "Treinta y Tres",
+      "flag": "uy"
+    },
+    {
+      "coordinates": [308, 1198],
+      "name": "Durazno",
+      "flag": "uy"
+    },
+    {
+      "coordinates": [650, 1398],
+      "name": "Rocha",
+      "flag": "uy"
+    },
+    {
+      "coordinates": [36, 14],
+      "name": "Pilar",
+      "flag": "py"
+    },
+    {
+      "coordinates": [403, 113],
+      "name": "Posadas",
+      "flag": "ar"
+    },
+    {
+      "coordinates": [278, 149],
+      "name": "Ituzaingó",
+      "flag": "ar"
+    },
+    {
+      "coordinates": [66, 434],
+      "name": "Mercedes",
+      "flag": "ar"
+    },
+    {
+      "coordinates": [127, 627],
+      "name": "Monte Caseros",
+      "flag": "ar"
+    },
+    {
+      "coordinates": [69, 545],
+      "name": "Curuzú Cuatiá",
+      "flag": "ar"
+    }
+  ],
+  "additionalNations": [
+    {
+      "coordinates": [1179, 597],
+      "name": "Viamão",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [1015, 943],
+      "name": "São José do Norte",
+      "flag": "Empire of Brazil"
+    },
+    {
+      "coordinates": [801, 1223],
+      "name": "Santa Vitória do Palmar",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [1143, 431],
+      "name": "Caxias do Sul",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [719, 730],
+      "name": "Lavras do Sul",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [599, 759],
+      "name": "Dom Pedrito",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [308, 427],
+      "name": "Itaqui",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [323, 650],
+      "name": "Quaraí",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [557, 632],
+      "name": "Rosário do Sul",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [1148, 539],
+      "name": "São Leopoldo",
+      "flag": "Empire of Brazil"
+    },
+    {
+      "coordinates": [1016, 480],
+      "name": "Lajeado",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [935, 367],
+      "name": "Soledade",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [716, 289],
+      "name": "Ijuí",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [627, 195],
+      "name": "Santa Rosa",
+      "flag": "Riograndense Republic"
+    },
+    {
+      "coordinates": [1478, 300],
+      "name": "Tubarão",
+      "flag": "Juliana Republic"
+    },
+    {
+      "coordinates": [1425, 342],
+      "name": "Criciúma",
+      "flag": "Juliana Republic"
+    },
+    {
+      "coordinates": [1469, 25],
+      "name": "Blumenau",
+      "flag": "Empire of Brazil"
+    },
+    {
+      "coordinates": [460, 747],
+      "name": "Rivera",
+      "flag": "uy"
+    },
+    {
+      "coordinates": [313, 659],
+      "name": "Artigas",
+      "flag": "uy"
+    },
+    {
+      "coordinates": [509, 1379],
+      "name": "Minas",
+      "flag": "uy"
+    },
+    {
+      "coordinates": [357, 1329],
+      "name": "Florida",
+      "flag": "uy"
+    },
+    {
+      "coordinates": [211, 530],
+      "name": "Paso de los Libres",
+      "flag": "ar"
+    },
+    {
+      "coordinates": [59, 836],
+      "name": "Concordia",
+      "flag": "ar"
+    },
+    {
+      "coordinates": [33, 1034],
+      "name": "Concepción del Uruguay",
+      "flag": "ar"
+    }
+  ],
+  "custom_tribes": [
+    "Bento Gonçalves",
+    "Giuseppe Garibaldi",
+    "Anita Garibaldi",
+    "Antônio de Sousa Neto",
+    "David Canabarro",
+    "Duque de Caxias",
+    "Bento Manuel",
+    "Gomes Jardim",
+    "Onofre Pires",
+    "Lucas de Oliveira",
+    "Domingos José de Almeida",
+    "Mariano de Mattos",
+    "Lanceiros Negros",
+    "Batalha do Seival",
+    "Batalha de Porongos",
+    "Ilha do Fanfa",
+    "Ponche Verde",
+    "Ponte da Azenha",
+    "Barro Vermelho",
+    "Lanchão Seival",
+    "Lanchão Farroupilha",
+    "Brigue Farroupilha",
+    "Cerco de Porto Alegre",
+    "Fructuoso Rivera",
+    "Manuel Oribe",
+    "Guarda Nacional",
+    "Cavalaria Farroupilha",
+    "Estância da Barra",
+    "Coxilha Grande",
+    "Aparados da Serra",
+    "Campanha Gaúcha",
+    "Missões Orientais",
+    "Barra de Rio Grande",
+    "Canal São Gonçalo",
+    "Cabo de Santa Marta",
+    "Ilha de Santa Catarina"
+  ],
+  "teamGameSpawnAreas": {
+    "2": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 1640,
+        "height": 576
+      },
+      {
+        "x": 0,
+        "y": 576,
+        "width": 1640,
+        "height": 972
+      }
+    ]
+  },
+  "themes": ["south_america"]
+}

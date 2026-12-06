@@ -114,6 +114,7 @@ export enum GameMapType {
   Pluto = "Pluto", // map-generator/assets/maps/pluto/info.json
   PulicatLake = "Pulicat Lake", // map-generator/assets/maps/pulicatlake/info.json
   QingChina = "Qing China", // map-generator/assets/maps/qingchina/info.json
+  RagamuffinWar = "Ragamuffin War", // map-generator/assets/maps/ragamuffinwar/info.json
   RioDeJaneiro = "Rio de Janeiro", // map-generator/assets/maps/riodejaneiro/info.json
   Russia = "Russia", // map-generator/assets/maps/russia/info.json
   SanFrancisco = "San Francisco", // map-generator/assets/maps/sanfrancisco/info.json
@@ -2386,6 +2387,55 @@ export const maps: readonly MapInfo[] = [
     author: "crunchybbb",
     descriptionKey: "map_description.qingchina",
     location: { lat: 40, lon: 98 },
+  },
+  {
+    id: "RagamuffinWar",
+    type: GameMapType.RagamuffinWar,
+    translationKey: "map.ragamuffinwar",
+    categories: ["south_america"],
+    defaultNationCount: 50,
+    themes: ["south_america"],
+    customTribes: [
+      { name: "Bento Gonçalves" },
+      { name: "Giuseppe Garibaldi" },
+      { name: "Anita Garibaldi" },
+      { name: "Antônio de Sousa Neto" },
+      { name: "David Canabarro" },
+      { name: "Duque de Caxias" },
+      { name: "Bento Manuel" },
+      { name: "Gomes Jardim" },
+      { name: "Onofre Pires" },
+      { name: "Lucas de Oliveira" },
+      { name: "Domingos José de Almeida" },
+      { name: "Mariano de Mattos" },
+      { name: "Lanceiros Negros" },
+      { name: "Batalha do Seival" },
+      { name: "Batalha de Porongos" },
+      { name: "Ilha do Fanfa" },
+      { name: "Ponche Verde" },
+      { name: "Ponte da Azenha" },
+      { name: "Barro Vermelho" },
+      { name: "Lanchão Seival" },
+      { name: "Lanchão Farroupilha" },
+      { name: "Brigue Farroupilha" },
+      { name: "Cerco de Porto Alegre" },
+      { name: "Fructuoso Rivera" },
+      { name: "Manuel Oribe" },
+      { name: "Guarda Nacional" },
+      { name: "Cavalaria Farroupilha" },
+      { name: "Estância da Barra" },
+      { name: "Coxilha Grande" },
+      { name: "Aparados da Serra" },
+      { name: "Campanha Gaúcha" },
+      { name: "Missões Orientais" },
+      { name: "Barra de Rio Grande" },
+      { name: "Canal São Gonçalo" },
+      { name: "Cabo de Santa Marta" },
+      { name: "Ilha de Santa Catarina" },
+    ],
+    author: "nelsondarosa",
+    descriptionKey: "map_description.ragamuffinwar",
+    location: { lat: -30.5, lon: -53 },
   },
   {
     id: "RioDeJaneiro",

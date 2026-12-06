@@ -178,6 +178,21 @@ Public Domain
 
 1683 borders approximated from modern provinces.
 
+### Ragamuffin War Map
+
+Elevation: [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) by Mapzen on AWS Open Data ([attribution](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)).  
+SRTM and GMTED2010 terrain data courtesy of the [U.S. Geological Survey](https://www.usgs.gov/)  
+[Public Domain](https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits)
+
+Coastlines and rivers: [Natural Earth](https://www.naturalearthdata.com/)  
+Public Domain
+
+Lagoons and inland waterways (Lagoa dos Patos, Lagoa Mirim, Lagoa Mangueira, Lago Guaíba, Laguna lagoon complex): © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)  
+Licensed under ODbL
+
+Historical flags (`Riograndense Republic`, `Juliana Republic`, `Empire of Brazil`): [Wikimedia Commons](https://commons.wikimedia.org/) (`File:Bandeira_do_Rio_Grande_do_Sul.svg`, `File:Flag_of_República_Juliana_(1839).svg`, `File:Flag_of_Brazil_(1822–1853).svg`)  
+Public Domain
+
 ## FFA Rating
 
 ### OFstats

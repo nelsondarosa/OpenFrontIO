@@ -561,7 +561,6 @@
     "continent": "Africa",
     "name": "Botswana"
   },
-
   {
     "code": "fr-bfc",
     "continent": "Europe",
@@ -5134,5 +5133,20 @@
     "code": "Zulu",
     "continent": "Africa",
     "name": "Zulu"
+  },
+  {
+    "code": "Riograndense Republic",
+    "continent": "South America",
+    "name": "Riograndense Republic"
+  },
+  {
+    "code": "Juliana Republic",
+    "continent": "South America",
+    "name": "Juliana Republic"
+  },
+  {
+    "code": "Empire of Brazil",
+    "continent": "South America",
+    "name": "Empire of Brazil"
   }
 ]
